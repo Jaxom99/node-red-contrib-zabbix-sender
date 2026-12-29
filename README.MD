@@ -1,8 +1,10 @@
-# node-red-contrib-zabbix-sender
+# node-red-contrib-zabbix-sender-timestamps
 ## About
 Send your data to Zabbix using the Zabbix trapper protocol.
-This node is the wrapper around [node-zabbix-sender](https://www.npmjs.com/package/node-zabbix-sender) library.
+This node is the wrapper around [node-zabbix-sender](https://www.npmjs.com/package/node-zabbix-sender) library, as updated by @minkalinda in https://github.com/minkalinda/node-zabbix-sender.
 ## Usage
+**! to be updated with new methods from @minkalinda**
+
 To send simple item data, send message with following payload:
 ```
 msg.payload = [
