@@ -18,7 +18,7 @@
   ],
   "node-red": {
     "nodes": {
-      "zabbix-sender": "zabbix-sender.js"
+      "zabbix-sender-timestamps": "zabbix-sender.js"
     }
   },
   "dependencies": {
