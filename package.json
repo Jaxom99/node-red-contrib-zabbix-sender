@@ -22,7 +22,7 @@
     }
   },
   "dependencies": {
-    "node-zabbix-sender": "git+https://github.com/minkalinda/node-zabbix-sender"
+    "node-zabbix-sender": "git+https://github.com/Jaxom99/node-zabbix-sender-timestamps"
   },
   "bugs": {
     "url": "https://github.com/Jaxom99/node-red-contrib-zabbix-sender/issues"
